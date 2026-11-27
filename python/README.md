@@ -1,6 +1,6 @@
 # :pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face::pleading_face:
 
-**Kocham** *jeść* **jedzenie**
+**Kocham** *jeść* ***jedzenie***
 
 | A | B |
 |---|---|
